@@ -27,6 +27,7 @@
      5-6. 유행어 : 파이에 햇볕을 쬐면 파이썬, 컴퓨터는 할로윈과 크리스마스를 구분하지 못해요 등 <br>
      5-7. 회고 : 하이라이트 위주 (갈아넣자 등) <br>
      5-8. 공덕 맛집 지도 <br>
+     5-9. 애완동물 자랑 <br>
  <br>
  Sidebar를 어떻게 생성해야 깔끔하게 나올까? <br>
  - 참조 : https://github.com/adriantanasa/github-wiki-sidebar/wiki
