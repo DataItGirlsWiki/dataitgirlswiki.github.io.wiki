@@ -48,6 +48,7 @@
  Sidebar를 어떻게 생성해야 깔끔하게 나올까? <br>
  - 참조 : https://github.com/adriantanasa/github-wiki-sidebar/wiki
  <br><br>
- made by 데잇걸즈 2기 두팔벌려\(^^)/ 팀 (GitHub @youngestsalon, @HeeYoungK, @eunorek, @chaewonkang, @annefromk) <br>
+ made by 데잇걸즈 2기 두팔벌려\(^^)/ 팀 <br>
+ (GitHub @youngestsalon, @HeeYoungK, @eunorek, @chaewonkang, @annefromk) <br>
  
 
