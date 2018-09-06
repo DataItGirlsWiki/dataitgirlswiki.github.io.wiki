@@ -1,4 +1,4 @@
-데잇걸즈 위키백과/Yearbook project '두팔벌려\^ㅁ^/'에 찾아오신 여러분을 환영합니다! <br>
+데잇걸즈 위키백과/Yearbook project에 찾아오신 여러분을 환영합니다! <br>
  <br>
  [데잇걸즈 2기] <br> 
    1. 프로그램 <br> 
@@ -48,6 +48,6 @@
  Sidebar를 어떻게 생성해야 깔끔하게 나올까? <br>
  - 참조 : https://github.com/adriantanasa/github-wiki-sidebar/wiki
  <br><br>
- made by 데잇걸즈 2기 HTML 스터디(GitHub @youngestsalon, @HeeYoungK, @Snakefeet42, @chaewonkang) <br>
+ made by 데잇걸즈 2기 두팔벌려\(^^)/ 팀 (GitHub @youngestsalon, @HeeYoungK, @eunorek, @chaewonkang, @annefromk) <br>
  
 
