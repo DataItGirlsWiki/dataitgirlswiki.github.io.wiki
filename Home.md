@@ -2,7 +2,7 @@
  <br>
  [데잇걸즈 2기] <br> 
    1. 프로그램 <br> 
-     1-1. 테크스킬
+     1-1. 테크스킬 <br>
        1-1-1. 사용 언어 : Python. Library(Pandas, Plotnine, Wordcloud, soynlp 등) <br> 
        1-1-2. 사용 프로그램 : Jekyll, GitHub, SourceTree, Atom, Anaconda, Jupyter Notebook 등 <br>
        1-1-3. 수업 교안 / Tutorial : 링크 <br>
@@ -20,8 +20,8 @@
        1-4-4. 기관행사 <br>
        1-4-5. 디자인(C.I 등) <br>
      1-5. 기타 <br>
-       1-5-1. 데바시 : 진영님, 은지 <br>
-       1-5-2. MT/행사 : MT(예정), Django Girls/Pycon 2018 단체 참여 등 <br>
+       1-5-1. 데바시 <br>
+       1-5-2. MT/행사 : MT, Django Girls/Pycon 2018 단체 참여 등 <br>
        1-5-3. 데잇어워즈 : 회차별 수상자 목록. 수상자 이름에는 2-3으로 링크 걸기. <br>
    2. 구성원 <br> 
      2-1. 선생님 : 애란쌤, 배로쌤, 지현쌤, 지해쌤, 특강 연사님들 등 <br>
